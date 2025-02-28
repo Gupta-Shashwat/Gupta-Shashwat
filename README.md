@@ -1,45 +1,55 @@
-<h1 align="center">Hi 👋, I'm Shashwat</h1>
-<h3 align="center">A passionate full stack developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gupta-shashwat" alt="gupta-shashwat" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gupta-shashwat" alt="gupta-shashwat" /></a> </p>
-
-- 🔭 I’m currently working on [FGL](https://github.com/futuregadgetlaboratory-fgl/fgl)
-
-- 🌱 I’m currently learning **cloud technologies and machine learning**
-
-- 👯 I’m looking to collaborate on [Keploy](https://github.com/keploy/keploy)
-
-- 🤝 I’m looking for help with [FGL](https://github.com/futuregadgetlaboratory-fgl/fgl)
-
-- 👨‍💻 All of my projects are available at (portfolio currently unavailable)
-
-- 💬 Ask me about **coding in general**
-
-- 📫 How to reach me **shashwatgupta9935@gmail.com**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shashwatgupta9935" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shashwatgupta9935" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/18569655" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="18569655" height="30" width="40" /></a>
-<a href="https://instagram.com/shashwatgupta9935" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shashwatgupta9935" height="30" width="40" /></a>
-<a href="https://medium.com/@stgupta9935" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@stgupta9935" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/stgupta9935" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="stgupta9935" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/stgupta9935/profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="stgupta9935/profile" height="30" width="40" /></a>
-<a href="https://discord.gg/pGW6gH29" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="pGW6gH29" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Shashwat Gupta, software developer building AI systems, backends and cloud infrastructure">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://gupta-shashwat.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-gupta--shashwat.github.io-a99bff?style=flat-square&labelColor=161a22" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/shashwatgupta9935">
+  <img src="https://img.shields.io/badge/LinkedIn-shashwatgupta9935-4fe0c0?style=flat-square&labelColor=161a22" alt="LinkedIn"></a>
+  <a href="mailto:stgupta9935@gmail.com">
+  <img src="https://img.shields.io/badge/Email-stgupta9935%40gmail.com-ffb455?style=flat-square&labelColor=161a22" alt="Email"></a>
+  <a href="https://gupta-shashwat.github.io/assets/Shashwat_Gupta_Resume.pdf">
+  <img src="https://img.shields.io/badge/Resume-PDF-e6e8ee?style=flat-square&labelColor=161a22" alt="Resume"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gupta-shashwat&show_icons=true&locale=en&layout=compact" alt="gupta-shashwat" /></p>
+I'm an AI Engineer II at **Creatium**. I build LLM agents, document and speech AI, the backends around them and the Kubernetes they run on. Before that I was on the founding team at **Neusort**, where I built the real-time backend for live AI interviews.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gupta-shashwat&show_icons=true&locale=en" alt="gupta-shashwat" /></p>
+### Things I've shipped
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gupta-shashwat&" alt="gupta-shashwat" /></p>
+- **Audiobook production platform:** backend infrastructure and AI services for the platform behind 50 to 70% of company revenue. Extraction accuracy went from 70% to 98% and review time per book from 8 hours to about 1.
+- **Creatium Coach:** an AI coaching platform. I built the Creator Portal and its 35 backend endpoints, design handoff to production in 3 weeks.
+- **Sentinel:** a multi-cloud cost platform that reconciles daily spend from 5 providers against their invoices to the cent. Production pilot in 8 days.
+- **Pronunciation checker:** a GPU service that checks AI-generated narration word by word. Mispronunciation recall went from 52% to 100%.
+- **Live AI interview platform:** a WebRTC backend with under 100 ms media latency, running 10,000+ interviews a month.
 
+### What I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Python-161a22?style=flat-square&logo=python&logoColor=a99bff" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-161a22?style=flat-square&logo=typescript&logoColor=a99bff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/LangGraph-161a22?style=flat-square&logo=langgraph&logoColor=a99bff" alt="LangGraph">
+  <img src="https://img.shields.io/badge/MCP-161a22?style=flat-square&logo=modelcontextprotocol&logoColor=a99bff" alt="MCP">
+  <img src="https://img.shields.io/badge/Gemini-161a22?style=flat-square&logo=googlegemini&logoColor=a99bff" alt="Gemini">
+  <img src="https://img.shields.io/badge/Claude-161a22?style=flat-square&logo=anthropic&logoColor=a99bff" alt="Claude">
+  <img src="https://img.shields.io/badge/OpenAI-161a22?style=flat-square" alt="OpenAI">
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-161a22?style=flat-square&logo=fastapi&logoColor=4fe0c0" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-161a22?style=flat-square&logo=nodedotjs&logoColor=4fe0c0" alt="Node.js">
+  <img src="https://img.shields.io/badge/Next.js-161a22?style=flat-square&logo=nextdotjs&logoColor=4fe0c0" alt="Next.js">
+  <img src="https://img.shields.io/badge/RabbitMQ-161a22?style=flat-square&logo=rabbitmq&logoColor=4fe0c0" alt="RabbitMQ">
+  <img src="https://img.shields.io/badge/Redis-161a22?style=flat-square&logo=redis&logoColor=4fe0c0" alt="Redis">
+  <img src="https://img.shields.io/badge/PostgreSQL-161a22?style=flat-square&logo=postgresql&logoColor=4fe0c0" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-161a22?style=flat-square&logo=mongodb&logoColor=4fe0c0" alt="MongoDB">
+  <img src="https://img.shields.io/badge/WebRTC-161a22?style=flat-square&logo=webrtc&logoColor=4fe0c0" alt="WebRTC">
+  <br>
+  <img src="https://img.shields.io/badge/Kubernetes-161a22?style=flat-square&logo=kubernetes&logoColor=ffb455" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Helm-161a22?style=flat-square&logo=helm&logoColor=ffb455" alt="Helm">
+  <img src="https://img.shields.io/badge/Argo%20CD-161a22?style=flat-square&logo=argo&logoColor=ffb455" alt="Argo CD">
+  <img src="https://img.shields.io/badge/Docker-161a22?style=flat-square&logo=docker&logoColor=ffb455" alt="Docker">
+  <img src="https://img.shields.io/badge/Terraform-161a22?style=flat-square&logo=terraform&logoColor=ffb455" alt="Terraform">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-161a22?style=flat-square&logo=githubactions&logoColor=ffb455" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Google%20Cloud-161a22?style=flat-square&logo=googlecloud&logoColor=ffb455" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/AWS-161a22?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Azure-161a22?style=flat-square" alt="Azure">
+</p>

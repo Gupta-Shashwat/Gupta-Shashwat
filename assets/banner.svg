@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shashwat Gupta, software developer building AI systems, backends and cloud infrastructure">
+  <style>
+    text { font-family: 'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    .glow { animation: float 18s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+    .glow:nth-of-type(2) { animation-duration: 23s; animation-delay: -7s; }
+    .glow:nth-of-type(3) { animation-duration: 27s; animation-delay: -13s; }
+    @keyframes float { to { transform: translate(70px, -36px) scale(1.18); } }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  </style>
+  <defs>
+    <radialGradient id="ai"><stop offset="0" stop-color="#a99bff" stop-opacity=".42"/><stop offset="1" stop-color="#a99bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="be"><stop offset="0" stop-color="#4fe0c0" stop-opacity=".28"/><stop offset="1" stop-color="#4fe0c0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cl"><stop offset="0" stop-color="#ffb455" stop-opacity=".24"/><stop offset="1" stop-color="#ffb455" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#07080b"/>
+    <ellipse class="glow" cx="900" cy="30" rx="340" ry="220" fill="url(#ai)"/>
+    <ellipse class="glow" cx="140" cy="310" rx="380" ry="220" fill="url(#be)"/>
+    <ellipse class="glow" cx="1160" cy="320" rx="300" ry="200" fill="url(#cl)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="20" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <text class="mono" x="64" y="76" fill="#8b93a7" font-size="14" letter-spacing="3">AI ENGINEER II · CREATIUM · LUCKNOW, INDIA</text>
+  <text x="61" y="148" fill="#f4f5f8" font-size="62" font-weight="800" letter-spacing="-2">Shashwat Gupta</text>
+  <text x="64" y="202" fill="#c4c9d4" font-size="27" font-weight="600">Software developer building <tspan fill="#a99bff">AI systems</tspan>,</text>
+  <text x="64" y="240" fill="#c4c9d4" font-size="27" font-weight="600"><tspan fill="#4fe0c0">backends</tspan> and <tspan fill="#ffb455">cloud infrastructure</tspan>.</text>
+  <g transform="translate(772 64)">
+    <rect width="364" height="174" rx="14" fill="#0d0f14" fill-opacity=".82" stroke="#fff" stroke-opacity=".09"/>
+    <circle cx="22" cy="22" r="5" fill="#ff6b6b" fill-opacity=".8"/><circle cx="40" cy="22" r="5" fill="#ffb455" fill-opacity=".8"/><circle cx="58" cy="22" r="5" fill="#4fe0c0" fill-opacity=".8"/>
+    <text class="mono" x="340" y="27" fill="#5d6577" font-size="12" text-anchor="end">about.yml</text>
+    <text class="mono" font-size="14" fill="#c4c9d4">
+      <tspan x="22" y="64"><tspan fill="#4fe0c0">role</tspan>: AI Engineer</tspan>
+      <tspan x="22" y="90"><tspan fill="#4fe0c0">focus</tspan>: [<tspan fill="#a99bff">AI</tspan>, <tspan fill="#a99bff">backend</tspan>, <tspan fill="#a99bff">cloud</tspan>]</tspan>
+      <tspan x="22" y="116"><tspan fill="#4fe0c0">stack</tspan>: [Python, TypeScript, Node.js,</tspan>
+      <tspan x="22" y="140" xml:space="preserve">        FastAPI, LangGraph, Kubernetes]</tspan>
+    </text>
+  </g>
+</svg>
